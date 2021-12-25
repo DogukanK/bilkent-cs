@@ -4,6 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { doc, getDoc } from "firebase/firestore/lite";
 import { auth, db, logout } from "./firebase";
 import "./app.css"
+import UserProfilePage from "./UserProfilePage";
 //ToDo::
 //Ergun
 
@@ -91,6 +92,7 @@ function FirstPage() {
    
     <div class="d-flex align-items-center">
     <div class="navbar-text username-css">{name}</div>
+        <a href="https://clubil.web.app/userprofilepage">
           <img
           src="https://www.nicepng.com/png/detail/137-1379898_anonymous-headshot-icon-user-png.png"
           class="rounded-circle"
@@ -98,6 +100,7 @@ function FirstPage() {
           alt="Black and White Portrait of a Man"
           loading="lazy"
         />
+        </a>
         <button type="button" class="btn btn-primary logout-button" onClick={logout}>Logout</button>
         
       
