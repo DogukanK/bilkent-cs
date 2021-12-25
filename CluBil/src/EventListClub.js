@@ -18,13 +18,13 @@ function FirstPage() {
   
     const [user, loading, error] = useAuthState(auth);
     const [name, setName] = useState("");
-    const [studentEmail, setStudentEmail] = useState("")
     const [role, setRole] = useState("");
     const [data, setData]= useState();
     const [activeItem, setActiveItem] = useState(0);
-    const [currentEventJoined, setJoined] = useState(false)
-    const [registeredEvents, setRegisteredEvent] = useState([])
+    const [show, setShow] = useState(false);
 
+    const handleClose = () => setShow(false);
+  const handleShow = () => setShow(true);
     
     const [noOfRows, setNoOfRows] = useState(1);
     const history = useNavigate();
@@ -33,20 +33,6 @@ function FirstPage() {
       var b = await Manage("event").getAllEvents()
       setData(b)
       setNoOfRows(b)
-    }
-
-    const joinEventHandler = async (eventId, studentMail) => {
-       setJoined(true)
-       await Manage("student").addJoinedEvent(studentMail, eventId)
-      await Manage("event").addStudentToEvent(eventId, studentMail)
-        
-        
-    }
-
-    const leaveEventHandler = async (eventId, studentMail) => {
-      setJoined(false)
-      await Manage("student").removeJoinedEvent(studentMail, eventId)
-      
     }
 
     const fetchUsername = async () => {
@@ -63,8 +49,6 @@ function FirstPage() {
             }
 
             setName(data.name);
-            setStudentEmail(docRef.id)
-            setRegisteredEvent(data.registeredEvents)
 
         } catch(err) {
             console.log(err);
@@ -86,28 +70,6 @@ function FirstPage() {
     if(data != null)
       console.log(data[0].getDescription())
     
-    const [show, setShow] = useState(false);
-
-  const handleClose = () => {
-    setShow(false);
-    setJoined(false)
-  }
-  const handleShow = (item) => {
-    setActiveItem(item)
-    
-    //
-    let eventId = (item + 1).toString()
-    console.log('itenm', eventId)
-    console.log('events', registeredEvents)
-
-    registeredEvents.forEach((event) => {
-      if(eventId == event) {
-        
-        setJoined(true)
-      }
-    })
-    setShow(true);
-  }
     
   if(data == null) {
     return <div>loading...</div>
