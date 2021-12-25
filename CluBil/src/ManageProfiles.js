@@ -38,14 +38,12 @@ export default function ManageProfiles () {
     };
 
     useEffect(() => {
-      
-      if (!user) return history("/");
-    //  fetchUsername();
-    }, [user]);
+        if(loading) return;
+      }, [loading]);
 
     return(
       <>
-        <nav class="navbar navbar-expand-sm navbar-dark navbar-custom">
+        <nav class="navbar navbar-expand-sm navbar-dark navbar-custom-admin">
  
   <div class="container-fluid">
     <button
@@ -72,20 +70,16 @@ export default function ManageProfiles () {
       </a>
      
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link" href="/first">Event List</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="/calendar">Calendar</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="/clubs">Clubs</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="/finance">Finance</a>
-        </li>
-      </ul>
-
+                <li class="nav-item">
+                  <a class="nav-link" href="/admin">Manage Events</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/manageclubs">Manage Clubs</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/manageprofiles">Manage Profiles</a>
+                </li>
+              </ul>
     </div>
     
 
