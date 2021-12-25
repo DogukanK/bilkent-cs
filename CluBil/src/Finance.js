@@ -76,13 +76,13 @@ export default function Finance () {
      
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <a class="nav-link" href="/first">Event List</a>
+          <a class="nav-link" href="/eventlistclub">Event List</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="/calendar">Calendar</a>
+          <a class="nav-link" href="/calendarclub">Calendar</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="/clubs">Clubs</a>
+          <a class="nav-link" href="/clubsclub">Clubs</a>
         </li>
         <li class="nav-item">
           <a class="nav-link" href="/finance">Finance</a>
