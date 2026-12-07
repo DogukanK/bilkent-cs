@@ -8,7 +8,7 @@ Each folder was a separate repository. Its full commit history, teammates includ
 | CS315 Programming Languages | [CS315-Group14](CS315-Group14) | Language design project, lex/yacc |
 | CS319 Object-Oriented Software Engineering | [CluBil](CluBil) | Student club manager (Group 1D) |
 | CS342 Operating Systems | [CS342-Project2](CS342-Project2), [CS342-Project3](CS342-Project3) | C projects |
-| CS453 Software Verification & Validation | [CS453-HW1](CS453-HW1) … [CS453-HW4](CS453-HW4) | Homework |
+| CS453 | [CS453-HW1](CS453-HW1) … [CS453-HW4](CS453-HW4) | Homework |
 | CS458 Software Verification & Validation | [CS458-Project1](CS458-Project1) … [CS458-Project3](CS458-Project3) | Test automation projects |
 | Student projects | [ChatKent](ChatKent), [SocialBettingProject](SocialBettingProject) | Team projects |
 
