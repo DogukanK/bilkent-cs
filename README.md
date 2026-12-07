@@ -16,6 +16,6 @@ Each folder was a separate repository. Its full commit history, teammates includ
 
 - Vendored dependencies (`node_modules`, Selenium jars, browser drivers) and files over 10 MB (mostly screen recordings of
   demos) were removed from the history to keep the repo small. Run `npm install` or fetch the drivers again to run a project.
-- The old repositories are archived and point here.
+- This repository replaces the separate per-project repositories, which were removed.
 - These are a student's solutions, shared to help you learn. If you are taking one of these courses, follow your
   course's academic integrity rules: do not submit this work as your own.
