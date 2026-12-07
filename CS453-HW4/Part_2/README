@@ -1,0 +1,7 @@
+For manually start wiremock, you can use this command:
+java -jar wiremock-jre8-standalone-2.33.2.jar --verbose
+
+For install dependencies:
+npm install
+
+
